@@ -1,0 +1,11 @@
+{
+  "name": "telegram",
+  "description": "Telegram channel for Claude Code — messaging bridge with access control. Manage pairing, allowlists, and policy via /telegram:access.",
+  "version": "0.0.1",
+  "keywords": [
+    "telegram",
+    "messaging",
+    "channel",
+    "mcp"
+  ]
+}
